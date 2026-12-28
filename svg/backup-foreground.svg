@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-backup-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g fill="none" stroke="#000" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="M 256 336 V 198"/><path d="M 210 244 L 256 198 L 302 244"/></g></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.164069) translate(-256 -256)">
+    <g fill="#FFFFFF" mask="url(#g-backup-cut)"><circle cx="186" cy="262" r="84"/><circle cx="292" cy="212" r="104"/><circle cx="346" cy="286" r="62"/><rect x="104" y="264" width="304" height="134" rx="67"/></g>
+  </g>
+</svg>

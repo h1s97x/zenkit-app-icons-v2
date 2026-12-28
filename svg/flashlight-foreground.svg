@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-flashlight-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="190" r="40" fill="#000"/><rect x="238" y="292" width="36" height="64" rx="18" fill="#000"/></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.143575) translate(-256 -256)">
+    <g><g mask="url(#g-flashlight-cut)"><rect x="156" y="132" width="200" height="124" rx="48" fill="#FFFFFF"/><rect x="196" y="220" width="120" height="200" rx="42" fill="#FFFFFF"/></g><circle cx="256" cy="190" r="22" fill="#FFFFFF" fill-opacity="0.55"/><g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"><path d="M 256 82 V 108"/><path d="M 180 94 L 204 116"/><path d="M 332 94 L 308 116"/></g></g>
+  </g>
+</svg>

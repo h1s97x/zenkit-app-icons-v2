@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-health-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><path d="M 150 250 H 198 L 222 210 L 256 300 L 280 236 L 298 250 H 362" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.164898) translate(-256 -256)">
+    <path d="M 256 402 C 224 376 104 300 104 204 C 104 148 148 108 200 108 C 228 108 248 122 256 144 C 264 122 284 108 312 108 C 364 108 408 148 408 204 C 408 300 288 376 256 402 Z" fill="#FFFFFF" mask="url(#g-health-cut)"/>
+  </g>
+</svg>

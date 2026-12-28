@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-paint-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="353" cy="256" r="10" fill="#000"/></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.152927) translate(-256 -256)">
+    <g transform="rotate(-38 256 256)"><g mask="url(#g-paint-cut)"><rect x="60" y="236" width="252" height="40" rx="20" fill="#FFFFFF"/><rect x="322" y="214" width="62" height="84" rx="18" fill="#FFFFFF"/><path d="M 394 216 C 424 220 450 236 466 256 C 450 276 424 292 394 296 Z" fill="#FFFFFF"/></g></g>
+  </g>
+</svg>

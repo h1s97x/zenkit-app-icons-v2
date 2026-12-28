@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-keyboard-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g fill="#000"><rect x="113" y="188" width="58" height="34" rx="11"/><rect x="189" y="188" width="58" height="34" rx="11"/><rect x="265" y="188" width="58" height="34" rx="11"/><rect x="341" y="188" width="58" height="34" rx="11"/><rect x="113" y="240" width="58" height="34" rx="11"/><rect x="189" y="240" width="58" height="34" rx="11"/><rect x="265" y="240" width="58" height="34" rx="11"/><rect x="341" y="240" width="58" height="34" rx="11"/><rect x="113" y="292" width="58" height="34" rx="11"/><rect x="189" y="292" width="134" height="34" rx="11"/><rect x="341" y="292" width="58" height="34" rx="11"/></g></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.143009) translate(-256 -256)">
+    <rect x="80" y="148" width="352" height="216" rx="48" fill="#FFFFFF" mask="url(#g-keyboard-cut)"/>
+  </g>
+</svg>

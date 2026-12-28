@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-compass-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g fill="#000"><rect x="249" y="98" width="14" height="48" rx="7"/><rect x="249" y="366" width="14" height="48" rx="7"/><rect x="98" y="249" width="48" height="14" rx="7"/><rect x="366" y="249" width="48" height="14" rx="7"/></g></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.177582) translate(-256 -256)">
+    <g><circle cx="256" cy="256" r="128" fill="none" stroke="#FFFFFF" stroke-width="28" mask="url(#g-compass-cut)"/><g transform="rotate(45 256 256)"><path d="M 256 158 L 218 256 L 256 354 Z" fill="#FFFFFF" fill-opacity="0.55"/><path d="M 256 158 L 294 256 L 256 354 Z" fill="#FFFFFF"/></g><circle cx="256" cy="256" r="16" fill="#FFFFFF"/></g>
+  </g>
+</svg>

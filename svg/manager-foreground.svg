@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <mask id="g-manager-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g fill="#000"><circle cx="200" cy="164" r="46"/><circle cx="326" cy="256" r="46"/><circle cx="238" cy="348" r="46"/></g></mask>
+  </defs>
+  <g transform="translate(54 54) scale(0.170105) translate(-256 -256)">
+    <g><g fill="#FFFFFF" mask="url(#g-manager-cut)"><rect x="108" y="151" width="296" height="26" rx="13"/><rect x="108" y="243" width="296" height="26" rx="13"/><rect x="108" y="335" width="296" height="26" rx="13"/></g><g fill="#FFFFFF"><circle cx="200" cy="164" r="32"/><circle cx="326" cy="256" r="32"/><circle cx="238" cy="348" r="32"/></g></g>
+  </g>
+</svg>

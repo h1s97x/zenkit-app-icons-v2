@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="512" y2="512">
+      <stop offset="0" stop-color="#CC70BE"/>
+      <stop offset="0.48" stop-color="#B94BA8"/>
+      <stop offset="1" stop-color="#993B8B"/>
+    </linearGradient>
+    <radialGradient id="gloss" gradientUnits="userSpaceOnUse" cx="150" cy="40" r="360">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="0.62" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shape"><rect width="512" height="512" rx="116"/></clipPath>
+    <mask id="g-paint-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="353" cy="256" r="10" fill="#000"/></mask>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect width="512" height="512" fill="url(#gloss)"/>
+  </g>
+  <rect x="2" y="2" width="508" height="508" rx="114" fill="none" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="4"/>
+  <g><g transform="rotate(-38 256 256)"><g mask="url(#g-paint-cut)"><rect x="60" y="236" width="252" height="40" rx="20" fill="#FFFFFF"/><rect x="322" y="214" width="62" height="84" rx="18" fill="#FFFFFF"/><path d="M 394 216 C 424 220 450 236 466 256 C 450 276 424 292 394 296 Z" fill="#FFFFFF"/></g></g></g>
+</svg>
