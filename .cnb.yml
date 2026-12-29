@@ -1,0 +1,23 @@
+# CNB 流水线配置：推送到 main 后，用官方 tencentcom/git-sync 插件同步到 GitHub 同名仓库。
+# 凭据（GITHUB_USERNAME / GITHUB_TOKEN）存放在密钥仓库 secret-env，通过 imports 引用。
+# sync_mode: rebase 保留 GitHub 侧平台文件，避免无条件 force 覆盖远端新提交。
+# 插件文档：https://cnb.cool/cnb/plugins/tencentcom/git-sync
+
+main:
+  push:
+    # push 到 main 后自动同步到 GitHub（h1s97x/zenkit-app-icons-v2）
+    # 凭据（GITHUB_USERNAME / GITHUB_TOKEN）存放在密钥仓库 secret-env，通过 imports 引用
+    - name: sync-to-github
+      imports:
+        - https://cnb.cool/h1s97x/secret-env/-/blob/main/env.yml
+      stages:
+        - name: sync to github
+          image: tencentcom/git-sync
+          settings:
+            target_url: https://github.com/h1s97x/zenkit-app-icons-v2.git
+            auth_type: https
+            username: ${GITHUB_USERNAME}
+            password: ${GITHUB_TOKEN}
+            branch: main
+            push_tags: true
+            sync_mode: rebase
